@@ -78,7 +78,7 @@ function updateCounter(targetDate) {
             document.getElementById('hours').textContent = padZero(duration.hours);
             document.getElementById('minutes').textContent = padZero(duration.minutes);
             document.getElementById('seconds').textContent = padZero(duration.seconds);
-            document.querySelector('.small').textContent = eventDate.toLocalString("en-US", {dateStyle:'long'});
+            document.querySelector('.small').textContent = eventDate.toLocaleString("en-US", {dateStyle: 'long'});
         }
     }, 1000);
     
