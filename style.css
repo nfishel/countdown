@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 20px;
+    display: flex;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-image: linear-gradient(#6a5acd, #8a7aed);
+}
+
+.container {
+    max-width: 800px;
+    width: 100%;
+    margin: auto;
+    align-content: center;
+    border: 2px solid #d2d2d2;
+    padding: 2rem;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    background-color: #f9f9f9;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+input, button {
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #d9d9d9;
+    width: 60%;
+    margin: auto;
+}
+
+button{
+    transition: all 0.2s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.18);
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: .95rem;
+    padding: 16px 12px;
+    line-height: 1rem;
+    align-content: center;
+}
+
+button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 6px 10px rgba(0,0,0,0.1);
+}
+button:active{
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.25);
+    
+}
+#reset-btn{
+    border-color:#9a8afd
+}
+#start-btn{
+    background-color: #9a8afd;
+    color: white;
+}
+
+.counter{
+    display: flex;
+    gap: 1rem;
+    text-align: center;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.counter div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 4rem;
+    font-weight: 900;
+    font-family: 'Roboto Mono', monospace;
+}
+
+.counter span{
+    font-size: .85rem;
+    
+}
+
+h1{
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text    
+}

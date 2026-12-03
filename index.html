@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Countdown</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>Count Down To <span id="event-title">...</span></h1>
+        <div class="form">
+            <input type="text" name="event" id="event" placeholder="What Event?" autofocus autocomplete="off">
+            <input type="datetime-local" name="target-date" id="target-date">
+            <button id="start-btn">Start Countdown</button>
+        </div>
+        <div class="counter">
+            <div><p id="days">00</p><span>DAYS</span></div>
+            <div><p id="hours">00</p><span>HOURS</span></div>
+            <div><p id="minutes">00</p><span>MINUTES</span></div>
+            <div><p id="seconds">00</p><span>SECONDS</span></div>
+        </div>
+        <button id="reset-btn">Reset</button>
+    </div>
+</body>
+</html>
